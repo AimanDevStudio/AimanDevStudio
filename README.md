@@ -1,8 +1,8 @@
-Hi👋,I'm AIMAN JAVED
-Crafting Modern & Responsive Web Experiences
- Email Me👉✉️ aimanjaved9797@gmail.com For collabaration/Project Or anything Else.🌸
- 💫 About Me:
-🔭 I’m currently working on<br>→ Front-End Web Development projects<br><br>🤝 I’m looking to collaborate on<br>→ Web Design & Responsive Website projects<br><br>🫶 I’m looking for help with<br>→ Improving JavaScript & advanced UI/UX<br><br>🌱 I’m currently learning<br>→ JavaScript & modern web technologies<br><br>💬 Ask me about<br>→ HTML, CSS, Bootstrap & Canva Design<br><br>⚡ Fun fact<br>→ I love turning ideas into clean and creative designs
+<h2>   Hi👋,I'm AIMAN JAVED </h2> 
+ ✨ Web Dev 💻 | Microsoft Expert 📊 | Canva Designer 🎨  <br> 
+ Email Me👉✉️ aimanjaved9797@gmail.com For collabaration/Project Or anything Else.🌸 <br> <br>
+- 💫 About Me:
+-🔭 I’m currently working on<br>→ Front-End Web Development projects<br><br>🤝 I’m looking to collaborate on<br>→ Web Design & Responsive Website projects<br><br>-🫶 I’m looking for help with<br>→ Improving JavaScript & advanced UI/UX<br><br> -🌱 I’m currently learning<br>→ JavaScript & modern web technologies<br><br>-💬 Ask me about<br>→ HTML, CSS, Bootstrap & Canva Design<br><br> -⚡ Fun fact<br>→ I love turning ideas into clean and creative designs
 
 
 ## 🌐 Socials:
@@ -15,9 +15,7 @@ Crafting Modern & Responsive Web Experiences
 ![](https://streak-stats.demolab.com/?user=AimanDevStudio&theme=shadow_blue&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AimanDevStudio&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AimanDevStudio&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
+ 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
